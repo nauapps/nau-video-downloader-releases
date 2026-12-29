@@ -1,22 +1,8 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nauapps/nau-video-download/main/src-tauri/icons/icon.png" alt="NAU Video Downloader logo" width="128">
-</p>
+# NAU Video Downloader
 
-<h1 align="center">NAU Video Downloader</h1>
+A Windows desktop app for downloading online videos and audio, managing download jobs, and creating local SRT transcripts with Whisper.
 
-<p align="center">A Windows desktop app for downloading online videos and audio, managing download jobs, and creating local SRT transcripts with Whisper.</p>
-
-<p align="center">
-  <a href="https://github.com/nauapps/nau-video-downloader-releases/releases/latest">Download latest release</a> ·
-  <a href="https://github.com/nauapps/nau-video-downloader-releases/releases">View all releases</a> ·
-  <a href="https://github.com/nauapps/nau-video-download">Source repository</a>
-</p>
-
-## Interface preview
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nauapps/nau-video-download/main/docs/planning/assets/settings-redesign-v1.png" alt="NAU Video Downloader Settings interface" width="960">
-</p>
+[Download the latest release](https://github.com/nauapps/nau-video-downloader-releases/releases/latest) · [View all releases](https://github.com/nauapps/nau-video-downloader-releases/releases) · [Source repository](https://github.com/nauapps/nau-video-download)
 
 ## What it does
 
