@@ -2,7 +2,7 @@
 
 A Windows desktop app for downloading online videos and audio, managing download jobs, and creating local SRT transcripts with Whisper.
 
-[Download the latest release](https://github.com/nauapps/nau-video-downloader-releases/releases/latest) · [View all releases](https://github.com/nauapps/nau-video-downloader-releases/releases) · [Source repository](https://github.com/nauapps/nau-video-download)
+[Download the latest release](https://github.com/nauapps/nau-video-downloader-releases/releases/latest) · [View all releases](https://github.com/nauapps/nau-video-downloader-releases/releases)
 
 ## What it does
 
@@ -32,10 +32,10 @@ Whisper models are downloaded on demand and are not bundled in the installer. Th
 
 ## Releases
 
-This repository contains signed Windows release artifacts and updater metadata for NAU Video Downloader. The application source code and development documentation are maintained in the [source repository](https://github.com/nauapps/nau-video-download).
+This repository contains signed Windows release artifacts and updater metadata for NAU Video Downloader.
 
 Each published release includes the Windows installer, its updater signature, and `latest.json` for the in-app updater.
 
 ## License and third-party software
 
-The application bundles and uses third-party software including yt-dlp and FFmpeg. See the notices included with each release and the source repository for licensing details.
+The application bundles and uses third-party software including yt-dlp and FFmpeg. See the notices included with each release for licensing details.
